@@ -3,7 +3,7 @@
 
 package:
   name: r-waveslim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1e98a823075e34fd80a3613ae62e731915bdb45bb8cf4b249f5be7a90d00a775
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
